@@ -1,0 +1,51 @@
+doctor_id,name,specialization,department,phone,email,availability,consultation_fee
+D0001,Dr. Sneha Sharma,Oncology,Oncology,9980999262,doc1@hospital.example,Available,500.00
+D0002,Dr. Meera Iyer,Dermatology,Dermatology,6021540636,doc2@hospital.example,Available,500.00
+D0003,Dr. Arjun Varma,Cardiology,Cardiology,6207664991,doc3@hospital.example,Emergency Only,300.00
+D0004,Dr. Vikas Joseph,Gastroenterology,Gastroenterology,7392179605,doc4@hospital.example,Available,500.00
+D0005,Dr. Anjali Kapoor,Cardiology,Cardiology,7290760600,doc5@hospital.example,Available,450.00
+D0006,Dr. Rahul Kumar,Dermatology,Dermatology,7710065056,doc6@hospital.example,Available,550.00
+D0007,Dr. Sanjay Kapoor,Neurology,Neurology,9713686983,doc7@hospital.example,Available,600.00
+D0008,Dr. Deepa Gupta,Dermatology,Dermatology,8262190947,doc8@hospital.example,Available,400.00
+D0009,Dr. Manish Singh,Neurology,Neurology,8513850065,doc9@hospital.example,Available,550.00
+D0010,Dr. Naveen Singh,Dermatology,Dermatology,7427592286,doc10@hospital.example,Available,600.00
+D0011,Dr. Naveen Thomas,Gastroenterology,Gastroenterology,8909824733,doc11@hospital.example,Available,500.00
+D0012,Dr. Suresh Chandra,Orthopedics,Orthopedics,6618020548,doc12@hospital.example,Available,500.00
+D0013,Dr. Deepa Patel,Gastroenterology,Gastroenterology,6224889684,doc13@hospital.example,Available,600.00
+D0014,Dr. Meera Shukla,Cardiology,Cardiology,6090770693,doc14@hospital.example,Available,700.00
+D0015,Dr. Arjun Varma,Orthopedics,Orthopedics,7573987347,doc15@hospital.example,Available,450.00
+D0016,Dr. Vikas Thomas,Pediatrics,Pediatrics,7190666278,doc16@hospital.example,Available,400.00
+D0017,Dr. Anjali Gupta,General Medicine,General Medicine,8840988159,doc17@hospital.example,Emergency Only,450.00
+D0018,Dr. Meera Singh,Gastroenterology,Gastroenterology,6972906204,doc18@hospital.example,Available,300.00
+D0019,Dr. Manish Shukla,Gastroenterology,Gastroenterology,8043352998,doc19@hospital.example,Available,350.00
+D0020,Dr. Deepa Nair,Oncology,Oncology,6878688183,doc20@hospital.example,Emergency Only,300.00
+D0021,Dr. Pooja Sharma,Oncology,Oncology,8777752733,doc21@hospital.example,Available,300.00
+D0022,Dr. Arjun Joseph,Pediatrics,Pediatrics,9126746663,doc22@hospital.example,Available,700.00
+D0023,Dr. Priya Singh,Dermatology,Dermatology,9520766820,doc23@hospital.example,Available,350.00
+D0024,Dr. Lakshmi Menon,Dermatology,Dermatology,6544271412,doc24@hospital.example,Available,450.00
+D0025,Dr. Sneha Sharma,General Medicine,General Medicine,9924129823,doc25@hospital.example,Available,300.00
+D0026,Dr. Ramesh Das,Dermatology,Dermatology,8621293923,doc26@hospital.example,Available,350.00
+D0027,Dr. Vijay Gupta,ENT,ENT,8845879629,doc27@hospital.example,Emergency Only,500.00
+D0028,Dr. Ritu Varma,Pediatrics,Pediatrics,6623277009,doc28@hospital.example,Available,450.00
+D0029,Dr. Ritu Menon,Cardiology,Cardiology,8050627403,doc29@hospital.example,Available,500.00
+D0030,Dr. Ramesh Reddy,Dermatology,Dermatology,9579530434,doc30@hospital.example,Available,450.00
+D0031,Dr. Pooja Joseph,Neurology,Neurology,9544891564,doc31@hospital.example,Available,500.00
+D0032,Dr. Kavya Kaur,General Medicine,General Medicine,6385240469,doc32@hospital.example,Emergency Only,700.00
+D0033,Dr. Arjun Kumar,Oncology,Oncology,7461727660,doc33@hospital.example,Available,600.00
+D0034,Dr. Sanjay Menon,ENT,ENT,6460364926,doc34@hospital.example,Available,300.00
+D0035,Dr. Sneha Bose,Gastroenterology,Gastroenterology,8949742592,doc35@hospital.example,Available,550.00
+D0036,Dr. Karan Kaur,Orthopedics,Orthopedics,7580289179,doc36@hospital.example,Available,700.00
+D0037,Dr. Vikas Iyer,Ophthalmology,Ophthalmology,9118540024,doc37@hospital.example,Available,500.00
+D0038,Dr. Vikas Kumar,Pediatrics,Pediatrics,6637763657,doc38@hospital.example,Available,700.00
+D0039,Dr. Amit Varma,Cardiology,Cardiology,6158331639,doc39@hospital.example,Available,450.00
+D0040,Dr. Manish Varma,Cardiology,Cardiology,7732333363,doc40@hospital.example,Available,700.00
+D0041,Dr. Anjali Sharma,Ophthalmology,Ophthalmology,8523788341,doc41@hospital.example,Available,600.00
+D0042,Dr. Arjun Chowdhury,Dermatology,Dermatology,7789479495,doc42@hospital.example,Available,550.00
+D0043,Dr. Karan Singh,Oncology,Oncology,8572956418,doc43@hospital.example,Available,300.00
+D0044,Dr. Ritu Chowdhury,Dermatology,Dermatology,7396808328,doc44@hospital.example,Available,600.00
+D0045,Dr. Deepa Reddy,Ophthalmology,Ophthalmology,6199732905,doc45@hospital.example,Available,400.00
+D0046,Dr. Sanjay Kaur,Dermatology,Dermatology,8913561659,doc46@hospital.example,Available,350.00
+D0047,Dr. Sneha Singh,General Medicine,General Medicine,9991155300,doc47@hospital.example,On Leave,450.00
+D0048,Dr. Vikas Chowdhury,Neurology,Neurology,6010384545,doc48@hospital.example,Available,700.00
+D0049,Dr. Rahul Nair,Pediatrics,Pediatrics,9211116225,doc49@hospital.example,Available,350.00
+D0050,Dr. Deepa Kumar,ENT,ENT,9655965959,doc50@hospital.example,Available,300.00
